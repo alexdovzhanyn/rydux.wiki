@@ -1,0 +1,1 @@
+Welcome to the Rydux documentation. If you see something that looks outdated or wrong, submit a pull request!
